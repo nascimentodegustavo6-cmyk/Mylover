@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uma Galáxia de Amor para Ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Tela Inicial -->
+  <div id="intro-screen">
+    <h1 class="intro-title">Voce é minha Galáxia!<br> </h1>
+    <div class="intro-heart-icon">💖</div>
+    <p class="intro-subtitle">Feliz aniversário, Anna Julya</p>
+    <button class="btn-enter" id="enter-btn">Entrar ♥</button>
+  </div>
+
+  <!-- Cena 3D -->
+  <div id="canvas-container"></div>
+  <div id="hint">Arraste para girar • Role para aproximar • Clique nos cards flutuantes</div>
+
+  <!-- Modal ao clicar em um card -->
+  <div id="memory-modal">
+    <div class="modal-card">
+      <div class="modal-media" id="modal-media"></div>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <p class="modal-text" id="modal-text"></p>
+      <button class="btn-back" id="close-modal">Voltar ♥</button>
+  <button id="audio-toggle" class="audio-btn" aria-label="Alternar som" title="Som ambiente">♪</button>
+
+    </div>
+  </div>
+
+  <!-- Three.js + OrbitControls via CDN -->
+  
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
